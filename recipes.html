@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakeEasy | Recipes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header Top -->
+    <div class="header-top">
+        <div class="container">
+            <div class="header-contact">
+                <span><i class="fas fa-phone"></i>+92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@makeeasy.pk</span>
+            </div>
+            <div class="header-links">
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="header">
+        <div class="main-header">
+            <div class="container">
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Make<span>Easy</span></h1>
+                    </a>
+                </div>
+
+                <!-- <div class="search-bar">
+                    <input type="text" placeholder="Search for fresh products...">
+                    <button><i class="fas fa-search"></i></button>
+                </div> -->
+
+                <div class="header-actions">
+                    <div class="header-action cart-action" id="cartButton">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Cart</span>
+                        <div class="cart-count" id="cartCount">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav">
+            <ul class="container">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="#categories">Categories <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="category/categ-vegetables.html">Fresh Vegetables</a></li>
+                        <li><a href="category/categ-fruits.html">Fresh Fruits</a></li>
+                        <li><a href="category/categ-meat.html">Meat & Poultry</a></li>
+                        <li><a href="category/categ-dairy.html">Dairy & Eggs</a></li>
+                        <li><a href="category/categ-bakery.html">Bakery</a></li>
+                        <li><a href="category/categ-beverages.html">Beverages</a></li>
+                    </ul>
+                </li>
+                <li><a href="todaysdeals.html">Today's Deals</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content - ALL PAGES IN ONE FILE -->
+    <main id="mainContent">
+        <!-- Recipes Page -->
+        <section id="recipes" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Delicious Recipes</h1>
+                    <p>Explore our collection of easy-to-make recipes using fresh ingredients from MakeEasy.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="container">
+                    <div class="recipes-grid" id="recipesGrid">
+                        <!-- Recipe cards will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MakeEasy</h3>
+                    <p>Pakistan's leading online grocery store delivering fresh produce, meat, dairy, and pantry
+                        essentials straight to your doorstep.</p>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="allproducts.html">All Products</a></li>
+                        <li><a href="todaysdeals.html">Today's Deals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shippingpolicy.html">Shipping Policy</a></li>
+                        <li><a href="returnpolicy.html">Return Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Main Street, Karachi, Pakistan</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>021-111-456-789</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@makeeasy.pk</span>
+                        </li>
+                    </ul>
+                    <!-- <div class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div> -->
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MakeEasy.pk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923001234567?text=Hi%20ChopFresh%2C%20I%20have%20a%20question" class="whatsapp-float"
+        target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart (<span id="cartHeaderCount">0</span>)</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <p style="text-align: center; color: #666; padding: 40px 0;">Your cart is empty</p>
+        </div>
+
+        <div class="cart-total">
+            <div class="total-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">Rs. 0</span>
+            </div>
+            <div class="total-row">
+                <span>Delivery</span>
+                <span id="deliveryCharge">Rs. 0</span>
+            </div>
+            <div class="total-row final">
+                <span>Total</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+        </div>
+        <div class="cart-buttons">
+            <button class="btn btn-primary" style="width: 100%;" id="checkoutBtn">Proceed to Checkout</button>
+            <button class="btn btn-outline" style="width: 100%;" id="continueShopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Checkout Page (Hidden by default) -->
+    <div class="checkout-page" id="checkoutPage">
+        <div class="container">
+            <div class="page-header">
+                <h1>Checkout</h1>
+                <p>Complete your order with delivery and payment details</p>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h2>Delivery Details</h2>
+
+                    <div class="form-group">
+                        <label for="checkoutEmail">Email or mobile phone number *</label>
+                        <input type="text" id="checkoutEmail" placeholder="Enter email or phone" required>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="newsletter" checked>
+                        <label for="newsletter">Email me with news and offers</label>
+                    </div>
+
+                    <h3 style="margin-top: 30px;">Shipping Address</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" placeholder="First name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" placeholder="Last name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" placeholder="Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="apartment">Apartment, suite, etc. (optional)</label>
+                        <input type="text" id="apartment" placeholder="Apartment, suite, etc.">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <input id="city" readonly value="Karachi" required>
+                        </div>
+                        <!-- <div class="form-group">
+                            <label for="province">Province *</label>
+                            <select id="province" required>
+                                <option value="">Select Province</option>
+                                <option value="sindh">Sindh</option>
+                                <option value="punjab">Punjab</option>
+                                <option value="kpk">Khyber Pakhtunkhwa</option>
+                                <option value="balochistan">Balochistan</option>
+                                <option value="islamabad">Islamabad</option>
+                            </select>
+                        </div> -->
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" placeholder="Phone number" required>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="saveInfo">
+                        <label for="saveInfo">Save this information for next time</label>
+                    </div>
+
+                    <h3 style="margin-top: 30px;">Shipping Method</h3>
+
+                    <div class="payment-method">
+                        <input type="radio" id="standardShipping" name="shipping" checked>
+                        <label for="standardShipping">
+                            <strong>Standard Shipping</strong><br>
+                            <small>Delivery within 24 hours - Rs. 150</small>
+                        </label>
+                    </div>
+
+                    <div class="payment-method">
+                        <input type="radio" id="expressShipping" name="shipping">
+                        <label for="expressShipping">
+                            <strong>Express Shipping</strong><br>
+                            <small>Delivery within 2 hours - Rs. 300</small>
+                        </label>
+                    </div>
+
+                    <div class="payment-options">
+                        <h3>Payment Method</h3>
+                        <p>All transactions are secure and encrypted.</p>
+
+                        <div class="payment-method">
+                            <input type="radio" id="cod" name="payment" checked>
+                            <label for="cod">Cash on Delivery (COD)</label>
+                        </div>
+
+                        <div class="payment-method">
+                            <input type="radio" id="bankDeposit" name="payment">
+                            <label for="bankDeposit">Bank Deposit</label>
+                        </div>
+
+                        <div class="payment-details" id="bankDetails">
+                            <p><strong>Make your payment directly into our bank account.</strong></p>
+                            <p>Please use your Order ID as the payment reference. Your order will not be shipped until
+                                the funds have cleared in our account.</p>
+                            <p><strong>Bank Details:</strong></p>
+                            <p>Habib Bank Limited, Main Tower Branch</p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Number: 01259874563215</p>
+                            <p>IBAN: PK36HABB0001259874563215</p>
+                            <p><strong>EasyPaisa</strong></p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Name: 03001234567</p>
+                            <p><strong>JazzCash</strong></p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Name: 03001234567</p>
+                            <p><strong>Please send payment receipt or Screenshot via WhatsApp: 0300-1234567</strong></p>
+                        </div>
+
+                        <!-- <div class="payment-method">
+                            <input type="radio" id="jazzcash" name="payment">
+                            <label for="jazzcash">JazzCash</label>
+                        </div>
+                        
+                        <div class="payment-method">
+                            <input type="radio" id="easypaisa" name="payment">
+                            <label for="easypaisa">EasyPaisa</label>
+                        </div> -->
+                    </div>
+
+                    <div class="form-checkbox" style="margin-top: 20px;">
+                        <input type="checkbox" id="billingSame" checked>
+                        <label for="billingSame">Billing address same as shipping address</label>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 30px; padding: 15px;"
+                        id="placeOrderBtn">Place Order</button>
+                </div>
+
+                <div class="checkout-summary">
+                    <h2>Order Summary</h2>
+                    <div id="checkoutOrderItems">
+                        <!-- Order items will be populated by JavaScript -->
+                    </div>
+
+                    <div class="order-summary-item">
+                        <span>Subtotal</span>
+                        <span id="checkoutSubtotal">Rs. 0</span>
+                    </div>
+
+                    <div class="order-summary-item">
+                        <span>Shipping</span>
+                        <span id="checkoutShipping">Rs. 150</span>
+                    </div>
+
+                    <div class="order-summary-item">
+                        <span>Tax</span>
+                        <span id="checkoutTax">Rs. 0</span>
+                    </div>
+
+                    <div class="order-summary-item" style="font-weight: 700; font-size: 18px;">
+                        <span>Total</span>
+                        <span id="checkoutTotal">Rs. 0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

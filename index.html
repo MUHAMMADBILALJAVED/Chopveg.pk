@@ -1,29 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chopfresh.pk | Fresh Groceries Delivered to Your Doorstep</title>
+    <title>MakeEasy | Fresh Groceries Delivered to Your Doorstep</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <style>
-    @import url('style.css');
-    </style>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Header Top -->
     <div class="header-top">
         <div class="container">
             <div class="header-contact">
-                <span><i class="fas fa-phone"></i> 021-111-456-789</span>
-                <span><i class="fas fa-envelope"></i> info@chopfresh.pk</span>
+                <span><i class="fas fa-phone"></i>+92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@makeeasy.pk</span>
             </div>
             <div class="header-links">
-                <a href="#" id="adminLoginBtn">Admin Login</a>
-                <a href="#">About Us</a>
-                <a href="#">Track Order</a>
-                <a href="#">FAQ</a>
-                <a href="#">Contact</a>
+                <a href="adminpage.html" target="_blank" id="adminLoginBtn">Admin Login</a>
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
             </div>
         </div>
     </div>
@@ -35,154 +36,163 @@
                 <button class="mobile-menu-btn" id="mobileMenuBtn">
                     <i class="fas fa-bars"></i>
                 </button>
-                
+
                 <div class="logo">
-                    <h1>Chop<span>Fresh</span></h1>
+                    <a href="index.html">
+                        <h1>Make<span>Easy</span></h1>
+                    </a>
                 </div>
-                
-                <div class="search-bar">
+
+                <!-- <div class="search-bar">
                     <input type="text" placeholder="Search for fresh products...">
                     <button><i class="fas fa-search"></i></button>
-                </div>
-                
+                </div> -->
+
                 <div class="header-actions">
                     <div class="header-action">
-                        <i class="fas fa-user"></i>
-                        <span>Account</span>
+                        <a href="account.html">
+                            <i class="fas fa-user"></i>
+                            <!-- <span>Account</span> -->
+                        </a>
                     </div>
                     <div class="header-action cart-action" id="cartButton">
                         <i class="fas fa-shopping-cart"></i>
                         <span>Cart</span>
-                        <div class="cart-count" id="cartCount">3</div>
+                        <div class="cart-count" id="cartCount">0</div>
                     </div>
                 </div>
             </div>
         </div>
-        
+
         <!-- Navigation -->
         <nav class="main-nav" id="mainNav">
             <ul class="container">
-                <li><a href="#" class="active">Home</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
                 <li class="dropdown">
-                    <a href="#">Categories <i class="fas fa-chevron-down"></i></a>
+                    <a href="#categories">Categories <i class="fas fa-chevron-down"></i></a>
                     <ul class="dropdown-menu">
-                        <li><a href="#">Fresh Vegetables</a></li>
-                        <li><a href="#">Fresh Fruits</a></li>
-                        <li><a href="#">Meat & Poultry</a></li>
-                        <li><a href="#">Dairy & Eggs</a></li>
-                        <li><a href="#">Bakery</a></li>
-                        <li><a href="#">Beverages</a></li>
+                        <li><a href="category/categ-vegetables.html">Fresh Vegetables</a></li>
+                        <li><a href="category/categ-fruits.html">Fresh Fruits</a></li>
+                        <li><a href="category/categ-meat.html">Meat & Poultry</a></li>
+                        <li><a href="category/categ-dairy.html">Dairy & Eggs</a></li>
+                        <li><a href="category/categ-bakery.html">Bakery</a></li>
+                        <li><a href="category/categ-beverages.html">Beverages</a></li>
                     </ul>
                 </li>
-                <li><a href="#">Today's Deals</a></li>
-                <li><a href="#">Best Sellers</a></li>
-                <li><a href="#">Recipes</a></li>
-                <li><a href="#">How It Works</a></li>
+                <li><a href="todaysdeals.html">Today's Deals</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <h2>Fresh Groceries Delivered to Your Doorstep</h2>
-            <p>Pakistan's leading online grocery store with the freshest produce, meat, dairy, and pantry essentials. Shop now and get free delivery on orders over Rs. 1000!</p>
-            <a href="#categories" class="btn btn-primary">Shop Now</a>
-        </div>
-    </section>
+    <!-- Main Content - ALL PAGES IN ONE FILE -->
+    <main id="mainContent">
+        <!-- Home Page -->
+        <section id="home" class="page-section active">
+            <section class="hero">
+                <div class="container">
+                    <h2>Fresh Groceries Delivered to Your Doorstep</h2>
+                    <p>Pakistan's leading online grocery store with the freshest produce, meat, dairy, and pantry
+                        essentials. Shop now and get free delivery on orders over Rs. 1000!</p>
+                </div>
+            </section>
 
-    <!-- Categories Section -->
-    <section class="section" id="categories">
-        <div class="container">
-            <div class="section-title">
-                <h2>Shop By Category</h2>
-            </div>
-            <div class="categories">
-                <!-- Categories will be populated by JavaScript -->
-            </div>
-        </div>
-    </section>
+            <!-- Categories Section -->
+            <section class="section" id="categories">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Shop By Category</h2>
+                    </div>
+                    <div class="categories" id="categoriesContainer">
+                        <!-- Categories will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
 
-    <!-- Featured Products Section -->
-    <section class="section" style="background-color: #f5f5f5;">
-        <div class="container">
-            <div class="section-title">
-                <h2>Featured Products</h2>
-            </div>
-            <div class="products">
-                <!-- Products will be populated by JavaScript -->
-            </div>
-        </div>
-    </section>
+            <!-- Featured Products Section -->
+            <section class="section" style="background-color: #f5f5f5;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Featured Products</h2>
+                    </div>
+                    <div class="products" id="featuredProducts">
+                        <!-- Featured products will be populated by JavaScript -->
+                    </div>
+                    <div class="view-all-btn">
+                        <a href="allproducts.html" class="btn btn-primary">View All Products</a>
+                    </div>
+                </div>
+            </section>
 
-    <!-- Features Section -->
-    <section class="section features">
-        <div class="container">
-            <div class="feature-grid">
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-shipping-fast"></i>
+            <!-- Features Section -->
+            <section class="section features">
+                <div class="container">
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h3>Fast Delivery</h3>
+                            <p>Get your groceries delivered within 2 hours in selected areas.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Fresh & Quality</h3>
+                            <p>We ensure the highest quality and freshness for all our products.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Safe & Secure</h3>
+                            <p>Secure payment and contactless delivery for your safety.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h3>24/7 Support</h3>
+                            <p>Our customer support team is available round the clock.</p>
+                        </div>
                     </div>
-                    <h3>Fast Delivery</h3>
-                    <p>Get your groceries delivered within 2 hours in selected areas.</p>
                 </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-leaf"></i>
-                    </div>
-                    <h3>Fresh & Quality</h3>
-                    <p>We ensure the highest quality and freshness for all our products.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Safe & Secure</h3>
-                    <p>Secure payment and contactless delivery for your safety.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-headset"></i>
-                    </div>
-                    <h3>24/7 Support</h3>
-                    <p>Our customer support team is available round the clock.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+            </section>
+        </section>
+
+        
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <h3>ChopFresh</h3>
-                    <p>Pakistan's leading online grocery store delivering fresh produce, meat, dairy, and pantry essentials straight to your doorstep.</p>
+                    <h3>MakeEasy</h3>
+                    <p>Pakistan's leading online grocery store delivering fresh produce, meat, dairy, and pantry
+                        essentials straight to your doorstep.</p>
                     <div class="payment-methods">
                         <i class="fab fa-cc-visa"></i>
                         <i class="fab fa-cc-mastercard"></i>
-                        <i class="fab fa-cc-paypal"></i>
-                        <i class="fab fa-cc-amex"></i>
                     </div>
                 </div>
                 <div class="footer-col">
                     <h3>Quick Links</h3>
                     <ul class="footer-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Shop</a></li>
-                        <li><a href="#">Today's Deals</a></li>
-                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="allproducts.html">All Products</a></li>
+                        <li><a href="todaysdeals.html">Today's Deals</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h3>Customer Service</h3>
                     <ul class="footer-links">
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Shipping Policy</a></li>
-                        <li><a href="#">Return Policy</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shippingpolicy.html">Shipping Policy</a></li>
+                        <li><a href="returnpolicy.html">Return Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -198,69 +208,49 @@
                         </li>
                         <li>
                             <i class="fas fa-envelope"></i>
-                            <span>info@chopfresh.pk</span>
+                            <span>info@makeeasy.pk</span>
                         </li>
                     </ul>
-                    <div class="newsletter-form">
+                    <!-- <div class="newsletter-form">
                         <input type="email" placeholder="Your Email">
                         <button><i class="fas fa-paper-plane"></i></button>
-                    </div>
+                    </div> -->
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 ChopFresh.pk. All rights reserved.</p>
+                <p>&copy; 2026 MakeEasy.pk. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/923001234567?text=Hi%20ChopFresh%2C%20I%20have%20a%20question" class="whatsapp-float" target="_blank">
+    <a href="https://wa.me/923001234567?text=Hi%20ChopFresh%2C%20I%20have%20a%20question" class="whatsapp-float"
+        target="_blank">
         <i class="fab fa-whatsapp"></i>
     </a>
 
     <!-- Cart Sidebar -->
     <div class="cart-sidebar" id="cartSidebar">
         <div class="cart-header">
-            <h3>Your Cart (<span id="cartHeaderCount">3</span>)</h3>
+            <h3>Your Cart (<span id="cartHeaderCount">0</span>)</h3>
             <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
         </div>
-        <div class="cart-items">
-            <!-- Cart items will be populated by JavaScript -->
+        <div class="cart-items" id="cartItemsContainer">
+            <p style="text-align: center; color: #666; padding: 40px 0;">Your cart is empty</p>
         </div>
-        
-        <!-- Payment Options -->
-        <div class="payment-options">
-            <h4>Select Payment Method</h4>
-            <div class="payment-method">
-                <input type="radio" id="cod" name="payment" checked>
-                <label for="cod">Cash on Delivery</label>
-            </div>
-            <div class="payment-method">
-                <input type="radio" id="card" name="payment">
-                <label for="card">Credit/Debit Card</label>
-            </div>
-            <div class="payment-method">
-                <input type="radio" id="jazzcash" name="payment">
-                <label for="jazzcash">JazzCash</label>
-            </div>
-            <div class="payment-method">
-                <input type="radio" id="easypaisa" name="payment">
-                <label for="easypaisa">EasyPaisa</label>
-            </div>
-        </div>
-        
+
         <div class="cart-total">
             <div class="total-row">
                 <span>Subtotal</span>
-                <span id="cartSubtotal">Rs. 2,450</span>
+                <span id="cartSubtotal">Rs. 0</span>
             </div>
             <div class="total-row">
                 <span>Delivery</span>
-                <span id="deliveryCharge">Rs. 150</span>
+                <span id="deliveryCharge">Rs. 0</span>
             </div>
             <div class="total-row final">
                 <span>Total</span>
-                <span id="cartTotal">Rs. 2,600</span>
+                <span id="cartTotal">Rs. 0</span>
             </div>
         </div>
         <div class="cart-buttons">
@@ -268,229 +258,185 @@
             <button class="btn btn-outline" style="width: 100%;" id="continueShopping">Continue Shopping</button>
         </div>
     </div>
-    
-    <!-- Admin Panel -->
-    <div class="admin-panel" id="adminPanel">
-        <div class="admin-header">
-            <h2>Admin Dashboard</h2>
-            <button class="btn btn-primary" id="closeAdminPanel">Close Admin</button>
-        </div>
-        
-        <div class="admin-tabs">
-            <button class="admin-tab active" data-tab="dashboard">Dashboard</button>
-            <button class="admin-tab" data-tab="products">Products</button>
-            <button class="admin-tab" data-tab="orders">Orders</button>
-            <button class="admin-tab" data-tab="customers">Customers</button>
-            <button class="admin-tab" data-tab="settings">Settings</button>
-        </div>
-        
-        <div class="admin-content">
-            <!-- Dashboard Section -->
-            <div class="admin-section active" id="dashboardSection">
-                <h3>Sales Overview</h3>
-                <div class="stats-cards">
-                    <div class="stat-card">
-                        <div class="stat-value" id="todaySales">Rs. 45,320</div>
-                        <div class="stat-label">Today's Sales</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value" id="weeklySales">Rs. 245,800</div>
-                        <div class="stat-label">Weekly Sales</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value" id="totalOrders">1,245</div>
-                        <div class="stat-label">Total Orders</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-value" id="totalProducts">86</div>
-                        <div class="stat-label">Total Products</div>
-                    </div>
-                </div>
-                
-                <h3>Recent Orders</h3>
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>Order ID</th>
-                            <th>Customer</th>
-                            <th>Amount</th>
-                            <th>Status</th>
-                            <th>Date</th>
-                        </tr>
-                    </thead>
-                    <tbody id="recentOrdersTable">
-                        <!-- Recent orders will be populated by JavaScript -->
-                    </tbody>
-                </table>
+
+    <!-- Checkout Page (Hidden by default) -->
+    <div class="checkout-page" id="checkoutPage">
+        <div class="container">
+            <div class="page-header">
+                <h1>Checkout</h1>
+                <p>Complete your order with delivery and payment details</p>
             </div>
-            
-            <!-- Products Section -->
-            <div class="admin-section" id="productsSection">
-                <h3>Product Management</h3>
-                <button class="btn btn-primary" id="addProductBtn">Add New Product</button>
-                
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Product Name</th>
-                            <th>Category</th>
-                            <th>Price</th>
-                            <th>Stock</th>
-                            <th>Actions</th>
-                        </tr>
-                    </thead>
-                    <tbody id="productsTable">
-                        <!-- Products will be populated by JavaScript -->
-                    </tbody>
-                </table>
-                
-                <!-- Add/Edit Product Form -->
-                <div class="admin-form" id="productForm" style="display: none;">
-                    <h4 id="formTitle">Add New Product</h4>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h2>Delivery Details</h2>
+
+                    <div class="form-group">
+                        <label for="checkoutEmail">Email or mobile phone number *</label>
+                        <input type="text" id="checkoutEmail" placeholder="Enter email or phone" required>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="newsletter" checked>
+                        <label for="newsletter">Email me with news and offers</label>
+                    </div>
+
+                    <h3 style="margin-top: 30px;">Shipping Address</h3>
+
                     <div class="form-row">
                         <div class="form-group">
-                            <label for="productName">Product Name</label>
-                            <input type="text" id="productName" placeholder="Enter product name">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" placeholder="First name" required>
                         </div>
                         <div class="form-group">
-                            <label for="productCategory">Category</label>
-                            <select id="productCategory">
-                                <option value="vegetables">Fresh Vegetables</option>
-                                <option value="fruits">Fresh Fruits</option>
-                                <option value="meat">Meat & Poultry</option>
-                                <option value="dairy">Dairy & Eggs</option>
-                                <option value="bakery">Bakery</option>
-                                <option value="beverages">Beverages</option>
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" placeholder="Last name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" placeholder="Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="apartment">Apartment, suite, etc. (optional)</label>
+                        <input type="text" id="apartment" placeholder="Apartment, suite, etc.">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <input id="city" readonly value="Karachi" required>
+                        </div>
+                        <!-- <div class="form-group">
+                            <label for="province">Province *</label>
+                            <select id="province" required>
+                                <option value="">Select Province</option>
+                                <option value="sindh">Sindh</option>
+                                <option value="punjab">Punjab</option>
+                                <option value="kpk">Khyber Pakhtunkhwa</option>
+                                <option value="balochistan">Balochistan</option>
+                                <option value="islamabad">Islamabad</option>
                             </select>
-                        </div>
+                        </div> -->
                     </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="productPrice">Price (Rs)</label>
-                            <input type="number" id="productPrice" placeholder="Enter price">
-                        </div>
-                        <div class="form-group">
-                            <label for="productStock">Stock Quantity</label>
-                            <input type="number" id="productStock" placeholder="Enter stock quantity">
-                        </div>
-                    </div>
+
                     <div class="form-group">
-                        <label for="productDescription">Description</label>
-                        <textarea id="productDescription" rows="3" placeholder="Enter product description"></textarea>
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" placeholder="Phone number" required>
                     </div>
-                    <div class="form-group">
-                        <label for="productImage">Image URL</label>
-                        <input type="text" id="productImage" placeholder="Enter image URL">
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="saveInfo">
+                        <label for="saveInfo">Save this information for next time</label>
                     </div>
-                    <div class="form-row">
-                        <button class="btn btn-primary" id="saveProductBtn">Save Product</button>
-                        <button class="btn btn-outline" id="cancelProductBtn">Cancel</button>
+
+                    <h3 style="margin-top: 30px;">Shipping Method</h3>
+
+                    <div class="payment-method">
+                        <input type="radio" id="standardShipping" name="shipping" checked>
+                        <label for="standardShipping">
+                            <strong>Standard Shipping</strong><br>
+                            <small>Delivery within 24 hours - Rs. 150</small>
+                        </label>
                     </div>
+
+                    <div class="payment-method">
+                        <input type="radio" id="expressShipping" name="shipping">
+                        <label for="expressShipping">
+                            <strong>Express Shipping</strong><br>
+                            <small>Delivery within 2 hours - Rs. 300</small>
+                        </label>
+                    </div>
+
+                    <div class="payment-options">
+                        <h3>Payment Method</h3>
+                        <p>All transactions are secure and encrypted.</p>
+
+                        <div class="payment-method">
+                            <input type="radio" id="cod" name="payment" checked>
+                            <label for="cod">Cash on Delivery (COD)</label>
+                        </div>
+
+                        <div class="payment-method">
+                            <input type="radio" id="bankDeposit" name="payment">
+                            <label for="bankDeposit">Bank Deposit</label>
+                        </div>
+
+                        <div class="payment-details" id="bankDetails">
+                            <p><strong>Make your payment directly into our bank account.</strong></p>
+                            <p>Please use your Order ID as the payment reference. Your order will not be shipped until
+                                the funds have cleared in our account.</p>
+                            <p><strong>Bank Details:</strong></p>
+                            <p>Habib Bank Limited, Main Tower Branch</p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Number: 01259874563215</p>
+                            <p>IBAN: PK36HABB0001259874563215</p>
+                            <p><strong>EasyPaisa</strong></p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Name: 03001234567</p>
+                            <p><strong>JazzCash</strong></p>
+                            <p>Account Name: MAKEEASY PAKISTAN</p>
+                            <p>Account Name: 03001234567</p>
+                            <p><strong>Please send payment receipt or Screenshot via WhatsApp: 0300-1234567</strong></p>
+                        </div>
+
+                        <!-- <div class="payment-method">
+                            <input type="radio" id="jazzcash" name="payment">
+                            <label for="jazzcash">JazzCash</label>
+                        </div>
+                        
+                        <div class="payment-method">
+                            <input type="radio" id="easypaisa" name="payment">
+                            <label for="easypaisa">EasyPaisa</label>
+                        </div> -->
+                    </div>
+
+                    <div class="form-checkbox" style="margin-top: 20px;">
+                        <input type="checkbox" id="billingSame" checked>
+                        <label for="billingSame">Billing address same as shipping address</label>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 30px; padding: 15px;"
+                        id="placeOrderBtn">Place Order</button>
                 </div>
-            </div>
-            
-            <!-- Orders Section -->
-            <div class="admin-section" id="ordersSection">
-                <h3>Order Management</h3>
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>Order ID</th>
-                            <th>Customer</th>
-                            <th>Items</th>
-                            <th>Total</th>
-                            <th>Status</th>
-                            <th>Date</th>
-                            <th>Actions</th>
-                        </tr>
-                    </thead>
-                    <tbody id="ordersTable">
-                        <!-- Orders will be populated by JavaScript -->
-                    </tbody>
-                </table>
-            </div>
-            
-            <!-- Customers Section -->
-            <div class="admin-section" id="customersSection">
-                <h3>Customer Management</h3>
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Name</th>
-                            <th>Email</th>
-                            <th>Phone</th>
-                            <th>Total Orders</th>
-                            <th>Total Spent</th>
-                            <th>Joined</th>
-                        </tr>
-                    </thead>
-                    <tbody id="customersTable">
-                        <!-- Customers will be populated by JavaScript -->
-                    </tbody>
-                </table>
-            </div>
-            
-            <!-- Settings Section -->
-            <div class="admin-section" id="settingsSection">
-                <h3>Store Settings</h3>
-                <div class="admin-form">
-                    <div class="form-group">
-                        <label for="storeName">Store Name</label>
-                        <input type="text" id="storeName" value="ChopFresh">
+
+                <div class="checkout-summary">
+                    <h2>Order Summary</h2>
+                    <div id="checkoutOrderItems">
+                        <!-- Order items will be populated by JavaScript -->
                     </div>
-                    <div class="form-group">
-                        <label for="storeEmail">Store Email</label>
-                        <input type="email" id="storeEmail" value="info@chopfresh.pk">
+
+                    <div class="order-summary-item">
+                        <span>Subtotal</span>
+                        <span id="checkoutSubtotal">Rs. 0</span>
                     </div>
-                    <div class="form-group">
-                        <label for="storePhone">Store Phone</label>
-                        <input type="text" id="storePhone" value="021-111-456-789">
+
+                    <div class="order-summary-item">
+                        <span>Shipping</span>
+                        <span id="checkoutShipping">Rs. 150</span>
                     </div>
-                    <div class="form-group">
-                        <label for="deliveryFee">Delivery Fee (Rs)</label>
-                        <input type="number" id="deliveryFee" value="150">
+
+                    <div class="order-summary-item">
+                        <span>Tax</span>
+                        <span id="checkoutTax">Rs. 0</span>
                     </div>
-                    <div class="form-group">
-                        <label for="freeDelivery">Free Delivery Over (Rs)</label>
-                        <input type="number" id="freeDelivery" value="1000">
+
+                    <div class="order-summary-item" style="font-weight: 700; font-size: 18px;">
+                        <span>Total</span>
+                        <span id="checkoutTotal">Rs. 0</span>
                     </div>
-                    <button class="btn btn-primary" id="saveSettingsBtn">Save Settings</button>
                 </div>
             </div>
         </div>
     </div>
-    
-    <!-- Login Modal -->
-    <div class="admin-panel" id="loginPanel">
-        <div class="admin-header">
-            <h2>Admin Login</h2>
-        </div>
-        <div class="admin-content">
-            <div class="admin-form" style="max-width: 400px; margin: 50px auto;">
-                <h3>Login to Admin Panel</h3>
-                <div class="form-group">
-                    <label for="adminUsername">Username</label>
-                    <input type="text" id="adminUsername" placeholder="Enter username">
-                </div>
-                <div class="form-group">
-                    <label for="adminPassword">Password</label>
-                    <input type="password" id="adminPassword" placeholder="Enter password">
-                </div>
-                <div class="form-group">
-                    <button class="btn btn-primary" id="loginBtn" style="width: 100%;">Login</button>
-                </div>
-                <p style="text-align: center; margin-top: 20px; color: #666;">
-                    Default credentials: admin / admin123
-                </p>
-            </div>
-        </div>
-    </div>
-    
+
     <!-- Overlay -->
     <div class="overlay" id="overlay"></div>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
+
 </html>
